@@ -16,16 +16,6 @@ MODEL = "qwen3:4b-instruct"
 
 async def analyze_cv(cv_text: str) -> CVProfile:
 
-    async def analyze_cv(cv_text: str) -> CVProfile:
-
-        print("\n========== DEBUG CV ==========")
-        print("Longitud del texto:", len(cv_text))
-        print("¿Contiene formación académica?:", "Formación Académica" in cv_text)
-        print("¿Contiene experiencia?:", "Experiencia Profesional" in cv_text)
-        print("¿Contiene idiomas?:", "Idiomas:" in cv_text)
-        print("Últimos 400 caracteres:")
-        print(cv_text[-400:])
-        print("==============================\n")
     
     instructions = """
     You are an accurate CV information extraction system.

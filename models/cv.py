@@ -45,3 +45,6 @@ class CVProfile(BaseModel):
         ...,
         description="Languages and proficiency levels"
     )
+class CVUploadResponse(BaseModel):
+    filename: str
+    profile: CVProfile
